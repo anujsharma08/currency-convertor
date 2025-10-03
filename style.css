@@ -1,0 +1,35 @@
+body{
+background-color: brown;
+}
+#heading{
+    text-align: center;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
+    align-items: center;
+    border: 2px solid black;
+    height: 500px;
+    width: 400px;
+    margin: 0 auto;
+    background-color: aqua;
+    margin-top: 60px;
+}
+.input-container{
+    display: flex;
+    flex-direction: column;  
+    padding: 5px; 
+}
+#head{
+  margin: 3px;
+}
+.fatc{
+    display: flex;
+    gap:1.5rem;
+}
+#result{
+    text-align: center;
+    background-color: azure;
+    border: 2px solid black;
+}
